@@ -1,0 +1,4 @@
+C:\Users\Rubiko\source\repos\4.2\4.2\obj\Debug\net8.0\4.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rubiko\source\repos\4.2\4.2\obj\Debug\net8.0\4.2.AssemblyInfoInputs.cache
+C:\Users\Rubiko\source\repos\4.2\4.2\obj\Debug\net8.0\4.2.AssemblyInfo.cs
+C:\Users\Rubiko\source\repos\4.2\4.2\obj\Debug\net8.0\4.2.csproj.CoreCompileInputs.cache
